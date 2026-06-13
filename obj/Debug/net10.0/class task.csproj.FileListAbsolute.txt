@@ -26,3 +26,4 @@ C:\Users\ghani\OneDrive\Desktop\home Task\obj\Debug\net10.0\refint\class task.dl
 C:\Users\ghani\OneDrive\Desktop\home Task\obj\Debug\net10.0\class task.pdb
 C:\Users\ghani\OneDrive\Desktop\home Task\obj\Debug\net10.0\class task.genruntimeconfig.cache
 C:\Users\ghani\OneDrive\Desktop\home Task\obj\Debug\net10.0\ref\class task.dll
+C:\Users\ghani\OneDrive\Desktop\home Task\obj\Debug\net10.0\class task.sourcelink.json

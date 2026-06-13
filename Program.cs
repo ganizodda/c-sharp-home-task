@@ -1,4 +1,5 @@
-﻿// System.Console.Write("Enter first name: ");
+﻿//Task1
+// System.Console.Write("Enter first name: ");
 // string firstname = Console.ReadLine();
 // System.Console.Write("Enter Last name: ");
 // string lastname = Console.ReadLine();
@@ -30,7 +31,7 @@
 
 
 
-
+//Task2
 // var p = new Post();
 
 // p.SetPost("This is our new post");
@@ -86,6 +87,7 @@
 // }
 
 
+//Task3
 // System.Console.Write("Name: ");
 // string Name = Console.ReadLine();
 // System.Console.Write("Number: ");
@@ -127,7 +129,7 @@
 
 
 
-
+//Task4
 // System.Console.Write("Firs Name: ");
 // string firstName = Console.ReadLine();
 // System.Console.Write("Last Name: ");
@@ -174,6 +176,7 @@
 // }
 
 
+//Task1
 // System.Console.Write("Firs Name: ");
 // string firstName = Console.ReadLine();
 // System.Console.Write("Last Name: ");
@@ -208,7 +211,7 @@
 // }
 
 
-
+//Task2
 // int a = Convert.ToInt32(Console.ReadLine());
 // int b = Convert.ToInt32(Console.ReadLine());
 
@@ -230,3 +233,44 @@
 
 
 
+
+// Console.Write("Name: ");
+// string name = Console.ReadLine();
+// Console.Write("Gradelevel: ");
+// int gradelevel = Convert.ToInt32(Console.ReadLine());
+// Console.Write("TestScores: ");
+// int a = Convert.ToInt32(Console.ReadLine());
+// int[] scoress = new int[a];
+// for(int i = 0 ; i<a ; i++)
+// {
+//     scoress[i] = Convert.ToInt32(Console.ReadLine());
+// }
+
+// var n = new Student()
+// {
+//   Name = name,
+//   GradeLavel = gradelevel,
+//   TestScore = scoress
+// };
+
+// System.Console.WriteLine(n.GetAverage());
+
+
+// class Student
+// {
+//     public string Name;
+//     public int GradeLavel;
+//     public int[] TestScore;
+//     public string GetAverage()
+//     {
+//         double sum = 0;
+//         int cnt = 0;
+//     foreach(var i in TestScore)
+//         {
+//             sum+=i;
+//             cnt++;
+//         }
+//         double Avarage = sum/cnt;
+//         return $"Congratulations Shahrom Sharipov on achieving above average scores ({Avarage}) in grade {cnt}!";
+//     }
+// }
